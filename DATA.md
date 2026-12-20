@@ -1,6 +1,6 @@
 # Calibration and circuit data
 
-The [data release](https://github.com/XiaohanEating/entropic-bounds/releases/tag/data-v1) accompanies *Entropic bounds on the preservation of entanglement and quantum magic*. The checksums of the five large files are in [DATA.sha256](DATA.sha256).
+The [data release](https://github.com/XiaohanEating/entropic-bounds/releases/tag/data-v1) accompanies *Entropic bounds on the preservation of entanglement and quantum magic*. The six large files are covered by [DATA.sha256](DATA.sha256) and [three-qubit.sha256](three-qubit.sha256).
 
 ## IBM Quantum calibration observations
 
@@ -17,6 +17,10 @@ The file calibrations.parquet preserves all 39,960,868 rows and ten columns from
 
 Layout counts refer to eligible layout-months. Transitions match the same device and physical path across adjacent calendar months.
 
+## Three-qubit simulations
+
+The three-qubit.zip archive contains 576 Parquet tables in the pilot and entropy evidence folders. Each study covers local depolarization and phase faults in 144 configurations with 8,971 layout-months per file. Columns with suffixes 0 and 1 refer to the two retained readouts. The paths.csv table determines row order. The later seven-encoding and monthly comparisons are in research/encoding/evidence in the experiment package.
+
 ## Four-qubit simulations
 
 The path_depol, path_phase, star_depol and star_phase ZIP files each contain 192 NumPy arrays in NPZ containers, one per circuit configuration. Extract the archives into the repository root to use the saved arrays instead of recomputing them. Each file holds the G, B and R outputs for every layout-month and record, the grouped summaries, the forecast errors, predictions and an independent propagation check. The path and star labels denote four-site chains and stars. The depol and phase labels denote local depolarization and phase faults.
@@ -24,3 +28,13 @@ The path_depol, path_phase, star_depol and star_phase ZIP files each contain 192
 ## LogicalQubit measurements
 
 MQ02 is a 24-qubit linear chain. The [official Quantum Cloud page](https://en.logicalqubit.com/product-yunpingtai.html) describes the service. The [LQCloud 0.6.2 release](https://pypi.org/project/lqcloud/0.6.2/) documents MQ02. The measured sample consists of 132 completed tasks. Qubit 19 was the target and qubit 20 the reference. The two 60-setting passes contain 3,072 shots per setting per pass. Before and after the passes, six computational-basis checks each used 1,024 shots. The total is 380,928. Programmed Pauli labels and measured counts support offline regrouping without another hardware run.
+
+## Monthly encoding decisions
+
+The [monthly summary](research/encoding/evidence/monthly/summary.csv) reports rates as fractions and costs in the units of the objective. The suffixes _lo and _hi give pointwise 95% percentile limits from 2,000 resamples. Each configuration and processor receives equal weight, with equal weight for target months within each processor and for matched paths within each target month.
+
+For each objective G, B or R, switch means that the two monthly sets of optimal partitions are disjoint. Among the previous winners, lose_optimum is the fraction that fall below the new optimum and loss is the average shortfall. best_loss, worst_loss and first_loss vary the tie rule. parity_loss uses fixed parity. old_tie records multiple previous winners. switch_1e6 uses an absolute tie tolerance of 0.000001. forced_loss assigns zero outside necessary switches. Dividing it by switch gives conditional_loss. For R, erase_magic measures how often the new optimum retains magic and the reused record loses it. The eta columns give the fractions of Z and ZZ faults for the two gate types.
+
+## MQ02 count decoding
+
+In the before and after blocks, settings 0 to 5 correspond to 0, 1, 00, 01, 10 and 11. In the early and late passes, each group of 15 settings measures T along three axes, F along three axes and Bell in nine product bases. The groups apply I, Z, X and Y. Bits are ordered target then reference. In the comparisons table B uses the Bell diagonal and Bdirect uses the full matrix. The fitted model endpoints are pred and high. The outer bounds pred_lo and pred_hi include sampling uncertainty. R uses physical projection and rawR uses empirical frequencies.

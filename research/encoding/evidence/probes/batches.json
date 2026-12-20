@@ -1,0 +1,6863 @@
+[
+  {
+    "indices": [
+      31,
+      33,
+      4,
+      49,
+      46,
+      35,
+      5,
+      34,
+      17,
+      48,
+      2,
+      15,
+      47,
+      50,
+      30,
+      19,
+      0,
+      16,
+      1,
+      45,
+      20,
+      32,
+      3,
+      18
+    ],
+    "layout": [
+      1
+    ],
+    "n": 1,
+    "payloads": [
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      },
+      {
+        "n_qubits": 1,
+        "n_clbits": 1,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "su2",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": [
+              0.8880738339771155,
+              0.0,
+              -0.45970084338098305,
+              0.0,
+              0.45970084338098305,
+              0.0,
+              0.8880738339771153,
+              0.0
+            ]
+          },
+          {
+            "name": "t",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "indices": [
+      43,
+      25,
+      22,
+      56,
+      28,
+      59,
+      38,
+      24,
+      53,
+      12,
+      54,
+      44,
+      40,
+      58,
+      11,
+      36,
+      23,
+      51,
+      37,
+      10,
+      7,
+      26,
+      8,
+      41,
+      39,
+      29,
+      55,
+      13,
+      27,
+      52,
+      21,
+      9,
+      57,
+      42,
+      14,
+      6
+    ],
+    "layout": [
+      1,
+      0
+    ],
+    "n": 2,
+    "payloads": [
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "sdg",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "z",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "x",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      },
+      {
+        "n_qubits": 2,
+        "n_clbits": 2,
+        "instructions": [
+          {
+            "name": "reset",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "reset",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "myhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "cz",
+            "qubits": [
+              0,
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "yhalf",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "barrier",
+            "qubits": [
+              1,
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              1
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "h",
+            "qubits": [
+              0
+            ],
+            "clbits": [],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              1
+            ],
+            "clbits": [
+              0
+            ],
+            "params": []
+          },
+          {
+            "name": "measure",
+            "qubits": [
+              0
+            ],
+            "clbits": [
+              1
+            ],
+            "params": []
+          }
+        ],
+        "initial_layout": [
+          1,
+          0
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+lqcloud==0.6.2\nnumpy==2.3.3\npolars==1.34.0\npytest==9.2.0\nscipy==1.16.2\nsympy==1.14.0\n
