@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: >-
+  Cite this repository for the reproducibility software. Cite the data-v1
+  release for calibration and simulation data. MQ02 counts accompany the software.
+type: software
+title: Reproducibility code and MQ02 measurements for Entropic bounds on the preservation of entanglement and quantum magic
+version: reproducibility-v2
+date-released: 2026-12-22
+url: https://github.com/XiaohanEating/entropic-bounds
+license: MIT
+authors:
+  - family-names: Yu
+    given-names: Xiaohan
+  - family-names: Zhao
+    given-names: Bo
+  - family-names: Qi
+    given-names: Xuyan
+  - family-names: Wang
+    given-names: Wenqing
+  - family-names: Gao
+    given-names: Yimin
+  - family-names: Luan
+    given-names: Tian
+  - family-names: Chen
+    given-names: Zhengyu
+  - family-names: An
+    given-names: Kang
+  - family-names: Shan
+    given-names: Zheng
